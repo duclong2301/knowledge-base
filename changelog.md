@@ -1,5 +1,15 @@
 # 📋 Changelog
 
+## Version 1.1.0 (December 2026)
+
+### ✨ Added
+- **Unity › Production Asset Standard (ZPAS v3.0)**: casing theo vai trò, công thức tên atomic, One Parent = One Folder, pipeline 3D/texture/UI/VFX/audio/localization, kiến trúc Manager/Controller/Handler, mirror mapping, ví dụ racing/simulation/puzzle, linter và checklist.
+
+### 🔄 Changed
+- **Unity › Project Structure**: thay bản "coming soon" bằng cây thư mục `_Production/` đầy đủ theo ZPAS.
+- **Unity › Naming Conventions**: thêm ghi chú ZPAS là chuẩn ưu tiên và bảng so sánh các điểm khác nhau.
+- Sidebar, trang Unity và trang chủ có link tới trang mới.
+
 ## Version 1.0.0 (January 2026)
 
 ### 🎉 Initial Release

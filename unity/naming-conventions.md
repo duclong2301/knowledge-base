@@ -2,6 +2,18 @@
 
 > Quy ước đặt tên toàn diện cho Unity Project
 
+> ⚠️ **Project production dùng [Production Asset Standard (ZPAS v3.0)](asset-standard.md).** Trang này là bộ tham khảo kiểu prefix (`T_`, `SM_`, `M_`, `CHAR_`…). Khi hai trang khác nhau, ZPAS thắng:
+>
+> | Hạng mục | Trang này | ZPAS |
+> |---|---|---|
+> | Texture / mesh / material | `T_Hero_D`, `SM_Chair`, `M_Wood` | `character_hero_body_tex_albedo`, `prop_chair_mesh`, `..._mat_clean` (lowercase, infix `tex`/`mesh`/`mat`) |
+> | Entity prefab | `CHAR_Player`, `PROP_Chair` | `Character_Hero_Archer` (Pascal_Snake_Case) |
+> | Prefab gắn code | `UI_Panel_Inventory` | `UIPopupShop` (PascalCase, khớp tên script) |
+> | Audio | `SFX_Explosion`, `MUS_MainTheme` | `..._sfx_explosion`, `bgm_main_theme_01` |
+> | Animation | `ANIM_Player_Run`, `AC_Player` | `..._ani_run`, `..._anm_main` |
+> | Thư mục | Chia theo loại file (`Textures/`, `Models/`) | Chia theo Parent (One Parent = One Folder) |
+> | File tạm / test | `TEMP_`, `TEST_`, `OLD_` | Cấm `temp`, `test`, `old`… trong asset production |
+
 ## Mục Lục
 
 1. [Nguyên Tắc Chung](#nguyên-tắc-chung)

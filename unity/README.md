@@ -6,6 +6,14 @@ Welcome to the Unity Development section! Here you'll find everything you need t
 
 ## 📚 Contents
 
+### [🏭 Production Asset Standard (ZPAS v3.0)](asset-standard.md)
+Chuẩn bắt buộc cho project production:
+- 3 loại casing theo vai trò (Pascal_Snake / PascalCase / lowercase_snake)
+- Công thức tên atomic `category_parent_part_type_property_variant_number`
+- One Parent = One Folder, vùng Commons
+- Pipeline 3D, texture PBR, UI, VFX, audio, localization
+- Linter, postprocessor, checklist
+
 ### [📝 Naming Conventions](naming-conventions.md)
 Complete guide to Unity naming conventions including:
 - Scripts (C# files)
@@ -40,10 +48,11 @@ Unity development best practices:
 ## 🚀 Getting Started
 
 If you're new to Unity development, we recommend starting with:
-1. [Naming Conventions](naming-conventions.md) - Establish good habits early
+1. [Production Asset Standard](asset-standard.md) - The studio asset standard
 2. [Project Structure](project-structure.md) - Set up your project correctly
-3. [Coding Standards](coding-standards.md) - Write clean, maintainable code
-4. [Best Practices](best-practices.md) - Optimize your workflow
+3. [Naming Conventions](naming-conventions.md) - General reference
+4. [Coding Standards](coding-standards.md) - Write clean, maintainable code
+5. [Best Practices](best-practices.md) - Optimize your workflow
 
 ## 📖 Additional Resources
 
@@ -53,4 +62,4 @@ If you're new to Unity development, we recommend starting with:
 
 ---
 
-*Last updated: January 2026*
+*Last updated: December 2026*
