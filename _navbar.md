@@ -1,17 +1,7 @@
 <!-- _navbar.md -->
 
-* Game Dev
-  * [Unity](/unity/)
-  * [Unreal Engine](/unreal/)
+* [Unity](/unity/)
 
-* Programming
-  * [C#](/programming/csharp/)
-  * [C++](/programming/cpp/)
-
-* Design
-  * [Level Design](/game-design/level-design.md)
-  * [Game Mechanics](/game-design/game-mechanics.md)
-
-* [Tools](/tools/)
+* [Asset Standard](/unity/asset-standard.md)
 
 * [About](/README.md)

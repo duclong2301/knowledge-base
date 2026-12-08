@@ -6,10 +6,8 @@
 
 > A comprehensive knowledge base for game development and programming
 
-- 🎮 Complete Unity & Unreal Engine guides
-- 💻 Programming best practices and design patterns
-- 🎨 Game design principles and mechanics
-- 🛠️ Development tools and workflows
+- 🏭 Production asset standard for Unity mobile
+- 📝 Naming conventions & project structure
 - 📚 Well-organized, searchable documentation
 
 [Get Started](README.md)

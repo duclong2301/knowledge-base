@@ -2,47 +2,20 @@
 
 > Comprehensive documentation for Game Development, Programming, and Best Practices
 
-Welcome to my personal knowledge base! This documentation covers everything from game development in Unity and Unreal Engine to programming best practices and game design principles.
+Welcome to my personal knowledge base! It currently covers Unity production standards; more sections are published as their content is written.
 
 ## 🚀 Quick Navigation
 
 ### 🎮 Unity Development
-Comprehensive Unity documentation including naming conventions, project structure, and coding standards.
+Unity documentation: production asset standard, naming conventions and project structure.
 - [Unity Documentation](/unity/)
 - [Production Asset Standard (ZPAS v3.0)](/unity/asset-standard.md)
 - [Naming Conventions](/unity/naming-conventions.md)
 - [Project Structure](/unity/project-structure.md)
-- [Coding Standards](/unity/coding-standards.md)
-- [Best Practices](/unity/best-practices.md)
-
-### 🎯 Unreal Engine
-Unreal Engine development guides, blueprint best practices, and C++ integration.
-- [Unreal Documentation](/unreal/)
-- [Naming Conventions](/unreal/naming-conventions.md)
-- [Blueprints](/unreal/blueprints.md)
-
-### 💻 Programming
-General programming concepts, design patterns, and language-specific guides.
-- [Programming Documentation](/programming/)
-- [C# Guidelines](/programming/csharp/)
-- [C++ Best Practices](/programming/cpp/)
-
-### 🎨 Game Design
-Game design principles, level design, mechanics, and player psychology.
-- [Game Design Documentation](/game-design/)
-- [Level Design](/game-design/level-design.md)
-- [Game Mechanics](/game-design/game-mechanics.md)
-- [Player Psychology](/game-design/psychology.md)
-
-### 🛠️ Tools & Workflows
-Development tools, Git workflows, and IDE setup guides.
-- [Tools Documentation](/tools/)
-- [Git Workflow](/tools/git-workflow.md)
-- [IDE Setup](/tools/ide-setup.md)
 
 ## 📖 How to Use This Documentation
 
-This knowledge base is organized into major sections, each focusing on a specific area:
+How to find things:
 
 1. **Browse by Topic**: Use the sidebar on the left to navigate through different sections
 2. **Search**: Use the search box in the sidebar to find specific topics

@@ -1,5 +1,10 @@
 # 📋 Changelog
 
+## Version 1.1.1 (December 2026)
+
+### 🙈 Hidden
+- Ẩn khỏi sidebar, navbar, trang bìa và trang chủ các mục chưa có nội dung: Unreal Engine, Programming (C#, C++), Game Design, Tools & Workflows, Unity › Coding Standards và Best Practices. File vẫn giữ trong repo; viết xong trang nào thì thêm link lại.
+
 ## Version 1.1.0 (December 2026)
 
 ### ✨ Added
